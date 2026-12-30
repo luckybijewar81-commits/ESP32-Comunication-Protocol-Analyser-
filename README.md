@@ -59,6 +59,12 @@ Project Status
 
 Wokwi simulation completed. Further testing and improvements are ongoing.
 
+## Project Simulation
+
+![ESP32 Communication Protocol Analyzer](Screenshot_2026-12-30-11-05-21-676_com.android.chrome-edit.jpg)
+
+[Open Wokwi Simulation](https://wokwi.com/projects/484807600588345345)
+
 Author
 
 Lucky Bijewar
